@@ -84,22 +84,6 @@ Meu foco é entender a lógica por trás das coisas e construir uma base sólida
 
 </div>
 
-### 📈 Atividade
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=tiagohfarias&bg_color=0d1117&color=00E676&line=00E676&point=ffffff&area=true&area_color=00E676&hide_border=true" alt="Activity Graph" />
-
-</div>
-
-### 🏆 Troféus
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=tiagohfarias&theme=darkhub&no-frame=true&no-bg=true&margin-w=8&column=7" alt="GitHub Trophies" />
-
-</div>
-
 ### 🐍 Contribuições
 
 <div align="center">
